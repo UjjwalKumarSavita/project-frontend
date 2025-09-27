@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sudoku Solver from Image</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>📸 Sudoku Solver</h1>
+    <input type="file" id="fileInput" accept="image/*"><br>
+    <img id="preview" class="preview"><br>
+    <button onclick="extractDigits()">Extract Sudoku</button>
+    <button onclick="solveSudoku()">Solve Sudoku</button>
+
+    <h2>Sudoku Grid</h2>
+    <div id="sudoku"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
